@@ -19,10 +19,10 @@ Welcome to the Interview wiki!
 # ML System Design
 * https://github.com/ethanenguyen/machine-learning-systems-design
 
-# 
+# https://leetcode.com/discuss/interview-question/566057/Machine-Learning-System-Design-%3A-A-framework-for-the-interview-day
 
-# 
-
+# LeetCode
+* https://docs.google.com/document/d/1wUCqhVHydWiDk6FJdFLSMpgigNrGcs4OFZg0Wa7JGEw/edit
 # 
 
 # 
