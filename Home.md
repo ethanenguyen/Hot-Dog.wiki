@@ -33,3 +33,4 @@ Welcome to the Interview wiki!
 * https://github.com/ethanenguyen/120-DS-Interview-Questions
 * https://www.gangboard.com/blog/machine-learning-interview-questions-and-answers
 * https://towardsdatascience.com/top-30-data-science-interview-questions-7dd9a96d3f5c
+* https://hackr.io/blog/data-science-interview-questions
