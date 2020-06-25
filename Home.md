@@ -30,5 +30,6 @@ Welcome to the Interview wiki!
 
 # Hodge Podge
 * https://towardsdatascience.com/over-100-data-scientist-interview-questions-and-answers-c5a66186769a
+* https://github.com/ethanenguyen/120-DS-Interview-Questions
 * https://www.gangboard.com/blog/machine-learning-interview-questions-and-answers
 * https://towardsdatascience.com/top-30-data-science-interview-questions-7dd9a96d3f5c
