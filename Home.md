@@ -11,6 +11,7 @@ Welcome to the Interview wiki!
 
 # ML Algo
 * https://github.com/ethanenguyen/ML-From-Scratch
+* http://www.holehouse.org/mlclass/index.html
 ## Deep Learning Practice
 * https://github.com/ethanenguyen/DeepLearningPractice
 ## ML Practice
@@ -23,6 +24,8 @@ Welcome to the Interview wiki!
 
 # LeetCode
 * https://docs.google.com/document/d/1wUCqhVHydWiDk6FJdFLSMpgigNrGcs4OFZg0Wa7JGEw/edit
-# 
+
+# Everything
+* https://stanford.edu/~shervine/
 
 # 
