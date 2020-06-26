@@ -56,73 +56,73 @@ You always toggle between “command mode” and “edit mode” using ESC key.
 
 
 A.	Quitting
-:x (Exit saving changes)
-:q (Exit as long as no changes)
-ZZ (Exit and save changes if any have been made)
-:q! (Exit and ignore any changes)
+`:x (Exit saving changes)`
+`:q (Exit as long as no changes)`
+`ZZ (Exit and save changes if any have been made)`
+`:q! (Exit and ignore any changes)`
  
 B.	Delete to end of file
-:.,d
-:1,.d (delete to beginning of file)
+`:.,d`
+`:1,.d (delete to beginning of file)`
  
 C.	Display/undisplay line numbers
-:set number
-:set nonumber
+`:set number`
+`:set nonumber`
  
 D.	Yank multiple copies of lines
-:mx
-Move cursor to lines you want to yank
-:y'x
-You will yank lines by moving cursor
-Do a 'p' to paste
+`:mx`
+`Move cursor to lines you want to yank`
+`:y'x`
+`You will yank lines by moving cursor`
+`Do a 'p' to paste`
  
 E.	Yank the current line
-yy
-:y (yank current line where cursor is positioned)
-yw (yank word)
+`yy`
+`:y (yank current line where cursor is positioned)`
+`yw (yank word)`
  
 F.	Moving to top and bottom of file
-Shift G (bottom of file)
-1G (top of file)
+`Shift G (bottom of file)`
+`1G (top of file)`
  
 G.	Search for strings
-/string (search forward for string)
-?string (search back for string)
+`/string (search forward for string)`
+`?string (search back for string)`
  
  
 H.	su check.conf
-/var/opt/OV/local/conf
+`/var/opt/OV/local/conf`
  
 I.	Using systool to get WWPN (World Wide Port Name)
-# systool -c fc_host -v | grep "port_name"
+`# systool -c fc_host -v | grep "port_name"`
  
 X.	Using systool to get WWNN (World Wide Node Name)
-# systool -c fc_host -v | grep "node_name"
+`# systool -c fc_host -v | grep "node_name"`
  
 K.	Check if HBA card is installed 
-# lspci | grep -I fibre
+`# lspci | grep -I fibre`
  
 L.	yum commands
-yum help
-yum list available (list all available packages)
-yum list installed (list all installed pakages)
-yum list all (list all installed and available packages)
-yum list kernel (list installed and available kernel packages)
-yum info vsftpd (list info about vsftpd package)
-yum list deplist nfs-utils (list dependencies & packages providing them)
-Yum repolist (display enabled software repos)
-Yum grouplist (list names of installed and available package groups)
-Yum groupinfo "Web Server" (Display description and contents of a package group
-Yum check-update (Query repositories for available package updates)
-Yum downgrade abc (downgrade the abc package to an earlier version)
+`yum help`
+`yum list available (list all available packages)`
+`yum list installed (list all installed pakages)`
+`yum list all (list all installed and available packages)`
+`yum list kernel (list installed and available kernel packages)`
+`yum info vsftpd (list info about vsftpd package)`
+`yum list deplist nfs-utils (list dependencies & packages providing them)`
+`Yum repolist (display enabled software repos)`
+`Yum grouplist (list names of installed and available package groups)`
+`Yum groupinfo "Web Server" (Display description and contents of a package group`
+`Yum check-update (Query repositories for available package updates)`
+`Yum downgrade abc (downgrade the abc package to an earlier version)`
  
 M.	Edit /etc/passwd, /etc/group
  
-# vipw -s (securely edits /etc/shadow as well and passwd file)
+`# vipw -s (securely edits /etc/shadow as well and passwd file)`
  
-# vipw (securely edits /etc/passwd)
+`# vipw (securely edits /etc/passwd)`
  
-# vigr -s (securely edits /etc/group)
+`# vigr -s (securely edits /etc/group)`
  
 N.	Yank or copy all text via vi editor and place it in a buffer
-O.	:%y
+O.	`:%y`
