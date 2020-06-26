@@ -1,5 +1,8 @@
 Welcome to the Interview wiki!
 
+#Metrics
+* https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/
+
 # Data Science
 * https://www.conordewey.com/blog/the-big-list-of-data-science-interview-resources/
 
