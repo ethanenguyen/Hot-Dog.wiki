@@ -1,5 +1,18 @@
 Welcome to the Interview wiki!
 
+**Question**: Please enumerate the various steps involved in an analytics project.
+
+**Answer**: Following are the numerous steps involved in an analytics project:
+
+    Understanding the business problem -> Gather requirements from stake holders 
+    Build ETL pipeline
+    Exploring and familiarizing with the data
+    Preparing the data for modeling by means of detecting outlier values, transforming variables, treating missing values, et cetera
+    Build baseline
+    Running the model and analyzing the result for making appropriate changes or modifications to the model (an iterative step that repeats until the best possible outcome is gained)
+    Validating the model using a new dataset
+    Implementing the model and tracking the result for analyzing the performance of the same
+
 
 # Data Science
 * https://www.conordewey.com/blog/the-big-list-of-data-science-interview-resources/
