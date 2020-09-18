@@ -13,7 +13,7 @@ Welcome to the Interview wiki!
     Validating the model using a new dataset
     Implementing the model and tracking the result for analyzing the performance of the same
 
-#Math
+# Math
 * https://medium.com/@faizanahemad/grasping-machine-learning-with-mathematical-theory-resources-dc7bad63793d
 
 # Data Science
